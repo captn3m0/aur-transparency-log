@@ -4,6 +4,19 @@ Walkthrough for `pelagos`: clone it from the AUR, list its commits, then ask the
 log when each commit was first seen. Git commit dates are set by the pusher and
 prove nothing; the log time comes from Sigstore's timestamp authority.
 
+## yay
+
+If you just want to set a cooldown with yay, copy the files in `hooks/yay` to `~/.config/yay`
+and edit your `init.lua` (create if it doesn't exist) to include the following:
+
+`require("aur-tl-pin")`
+
+Finally, set a cooldown by editing `COOLDOWN_DAYS` variable in `aur-tl-pin.sh`.
+
+## API
+
+If you want to use the API for other AUR helpers or monitor AUR for something else, keep reading.
+
 ```sh
 B=https://aur-tl.captnemo.in
 ```
