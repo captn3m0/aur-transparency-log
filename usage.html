@@ -31,6 +31,17 @@ timestamps for an AUR package</h1>
 commits, then ask the log when each commit was first seen. Git commit
 dates are set by the pusher and prove nothing; the log time comes from
 Sigstore's timestamp authority.</p>
+<h2 id="yay">yay</h2>
+<p>If you just want to set a cooldown with yay, copy the files in
+<code>hooks/yay</code> to <code>~/.config/yay</code> and edit your
+<code>init.lua</code> (create if it doesn't exist) to include the
+following:</p>
+<p><code>require("aur-tl-pin")</code></p>
+<p>Finally, set a cooldown by editing <code>COOLDOWN_DAYS</code>
+variable in <code>aur-tl-pin.sh</code>.</p>
+<h2 id="api">API</h2>
+<p>If you want to use the API for other AUR helpers or monitor AUR for
+something else, keep reading.</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">B</span><span class="op">=</span>https://aur-tl.captnemo.in</span></code></pre></div>
 <h2 id="1-clone-and-list-commits">1. Clone and list commits</h2>
 <div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://aur.archlinux.org/pelagos.git</span>
